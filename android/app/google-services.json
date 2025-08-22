@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563526056007",
+    "project_id": "excelform-b308d",
+    "storage_bucket": "excelform-b308d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563526056007:android:5f8e2f88180d08b12a9962",
+        "android_client_info": {
+          "package_name": "com.example.haa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrL7i2CoXVo74HuKrQJ8fEmXbjwk6ROYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
